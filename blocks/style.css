@@ -1,0 +1,94 @@
+/* --- Стилі для МЕНЮ (копія загального стилю) --- */
+.main-header {
+    position: fixed; top: 0; left: 0; width: 100%; height: 70px;
+    background-color: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 9999; display: flex; align-items: center; justify-content: center;
+    font-family: 'Montserrat', sans-serif;
+}
+.header-container { width: 100%; max-width: 1200px; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-weight: 800; font-size: 1.2rem; color: #2980b9; }
+.nav-menu { display: flex; gap: 10px; }
+.nav-btn { text-decoration: none; color: #333; font-weight: 600; padding: 8px 16px; border-radius: 4px; transition: 0.3s; }
+.nav-btn:hover { background: #ecf0f1; color: #2980b9; }
+.nav-btn.active { background: #2980b9; color: white; }
+
+/* --- Основний код завдання --- */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    overflow: hidden; 
+}
+
+/* ВАЖЛИВО: додаємо padding-top для body, щоб меню не перекривало контент */
+body {
+    padding-top: 70px; 
+    box-sizing: border-box; /* Щоб padding враховувався у height */
+}
+
+/* Головний контейнер */
+.container {
+    display: flex;
+    width: 100vw;
+    /* Висота розраховується: весь екран мінус висота меню */
+    height: calc(100vh - 70px); 
+    background-color: #ccc;
+}
+
+/* Загальні стилі для тексту в блоках */
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: bold;
+    border: 1px solid #000;
+    box-sizing: border-box;
+}
+
+/* --- ЛІВА ПАНЕЛЬ --- */
+.sidebar {
+    background-color: #ffcc00;
+    width: 30%;
+    min-width: 150px;
+    height: 100%;
+    margin-right: 10px;
+}
+
+/* --- ПРАВА КОЛОНКА --- */
+.right-column {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    height: 100%;
+    min-width: 0;
+}
+
+/* --- ВНУТРІШНІ БЛОКИ --- */
+.header {
+    background-color: #0066ff;
+    color: white;
+    height: 20%;
+    min-height: 50px;
+    margin-bottom: 10px;
+}
+
+.content {
+    background-color: #ffffff;
+    color: black;
+    height: 50%;
+    min-height: 50px;
+    margin-bottom: 10px;
+}
+
+.footer {
+    background-color: #0066ff;
+    color: white;
+    flex-grow: 1;
+    min-height: 50px;
+}
+
+/* --- RESIZE --- */
+.resize-x { resize: horizontal; overflow: auto; }
+.resize-y { resize: vertical; overflow: auto; }
